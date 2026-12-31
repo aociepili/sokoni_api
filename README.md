@@ -1,6 +1,6 @@
-# duka-api
+# sokoni-api
 
-API de DukaLangu, en PHP (>= 8.1) sans framework, organisée comme `api-chiksoft-v2`.
+API de Sokoni, en PHP (>= 8.1) sans framework, 
 
 ## Installation
 
