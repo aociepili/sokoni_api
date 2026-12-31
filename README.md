@@ -1,10 +1,8 @@
 # sokoni-api
 
 <<<<<<< HEAD
-API de Sokoni , en PHP (>= 8.1) sans framework, organisée comme `api-chiksoft-v2`.
+API de Sokoni , en PHP (>= 8.1) sans framework
 =======
-API de Sokoni, en PHP (>= 8.1) sans framework, 
->>>>>>> 74e2faac5248711049cfe2f981ed742056a983f3
 
 ## Installation
 
@@ -21,9 +19,9 @@ super administrateur, dont elle affiche le mot de passe.
 
 Base déjà installée : appliquer les nouveaux fichiers de `database/migrations/` dans l'ordre.
 
-Test : `GET http://localhost/duka-api/api`
+Test : `GET http://localhost/sokoni-api/api`
 
-Vérifier l'installation : `php database/verifier.php http://localhost/duka-api`
+Vérifier l'installation : `php database/verifier.php http://localhost/sokoni-api`
 
 Guides : [frontend](docs/API.md), [mise en ligne](docs/MISE_EN_LIGNE.md)
 
