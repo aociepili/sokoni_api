@@ -1,6 +1,10 @@
-# duka-api
+# sokoni-api
 
+<<<<<<< HEAD
 API de Sokoni , en PHP (>= 8.1) sans framework, organisée comme `api-chiksoft-v2`.
+=======
+API de Sokoni, en PHP (>= 8.1) sans framework, 
+>>>>>>> 74e2faac5248711049cfe2f981ed742056a983f3
 
 ## Installation
 
