@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Certains hébergeurs (PHP-FPM, CGI) retirent cet en-tête, qui porte le token
+SetEnvIf Authorization "(.+)" HTTP_AUTHORIZATION=$1
+
+# Seuls l'API, les photos et la vérification du certificat HTTPS sont accessibles : tout autre fichier est interne
+RewriteRule ^(?!$|index\.php$|api(/|$)|public/img/.|\.well-known/acme-challenge/) - [F]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
